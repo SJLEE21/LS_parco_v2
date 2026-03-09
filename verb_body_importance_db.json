@@ -1,0 +1,1777 @@
+{
+  "verb_database": {
+    "walk": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "run": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "jog": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "sprint": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 4,
+      "right_arm": 4,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "march": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 4,
+      "right_arm": 4,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "stride": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "stroll": {
+      "head": 2,
+      "torso": 2,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "step": {
+      "head": 1,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "pace": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "stumble": {
+      "head": 3,
+      "torso": 4,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "limp": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 4
+    },
+    "sneak": {
+      "head": 3,
+      "torso": 4,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "tiptoe": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "crawl": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "shuffle": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "wander": {
+      "head": 3,
+      "torso": 2,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "jump": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "hop": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "skip": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "leap": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "bounce": {
+      "head": 3,
+      "torso": 4,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "land": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "turn": {
+      "head": 4,
+      "torso": 5,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 4,
+      "right_leg": 4
+    },
+    "spin": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 4,
+      "right_leg": 4
+    },
+    "rotate": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 4,
+      "right_leg": 4
+    },
+    "circle": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "pivot": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 4
+    },
+    "sway": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "twist": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "wave": {
+      "head": 2,
+      "torso": 2,
+      "left_arm": 2,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "raise": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 4,
+      "right_arm": 4,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "lift": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "reach": {
+      "head": 3,
+      "torso": 3,
+      "left_arm": 4,
+      "right_arm": 5,
+      "left_leg": 2,
+      "right_leg": 2
+    },
+    "grab": {
+      "head": 3,
+      "torso": 3,
+      "left_arm": 4,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "grasp": {
+      "head": 3,
+      "torso": 3,
+      "left_arm": 4,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "hold": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 4,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "catch": {
+      "head": 4,
+      "torso": 3,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 2,
+      "right_leg": 2
+    },
+    "throw": {
+      "head": 3,
+      "torso": 4,
+      "left_arm": 3,
+      "right_arm": 5,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "toss": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "push": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "pull": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "punch": {
+      "head": 3,
+      "torso": 4,
+      "left_arm": 3,
+      "right_arm": 5,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "slap": {
+      "head": 3,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "clap": {
+      "head": 2,
+      "torso": 2,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "point": {
+      "head": 4,
+      "torso": 2,
+      "left_arm": 2,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "gesture": {
+      "head": 3,
+      "torso": 3,
+      "left_arm": 4,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "swing": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 4,
+      "right_arm": 5,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "stretch": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 4,
+      "right_leg": 4
+    },
+    "flex": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "fold": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "cross": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 2,
+      "right_leg": 2
+    },
+    "scratch": {
+      "head": 3,
+      "torso": 2,
+      "left_arm": 2,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "rub": {
+      "head": 2,
+      "torso": 2,
+      "left_arm": 4,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "wipe": {
+      "head": 3,
+      "torso": 3,
+      "left_arm": 3,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "pat": {
+      "head": 2,
+      "torso": 2,
+      "left_arm": 2,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "tap": {
+      "head": 2,
+      "torso": 2,
+      "left_arm": 2,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "touch": {
+      "head": 3,
+      "torso": 2,
+      "left_arm": 3,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "place": {
+      "head": 3,
+      "torso": 3,
+      "left_arm": 4,
+      "right_arm": 5,
+      "left_leg": 2,
+      "right_leg": 2
+    },
+    "put": {
+      "head": 3,
+      "torso": 3,
+      "left_arm": 4,
+      "right_arm": 5,
+      "left_leg": 2,
+      "right_leg": 2
+    },
+    "pick": {
+      "head": 3,
+      "torso": 4,
+      "left_arm": 4,
+      "right_arm": 5,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "drop": {
+      "head": 3,
+      "torso": 2,
+      "left_arm": 4,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "carry": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "hug": {
+      "head": 3,
+      "torso": 4,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 2,
+      "right_leg": 2
+    },
+    "shake": {
+      "head": 3,
+      "torso": 3,
+      "left_arm": 4,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "stir": {
+      "head": 3,
+      "torso": 2,
+      "left_arm": 3,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "drink": {
+      "head": 5,
+      "torso": 2,
+      "left_arm": 2,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "eat": {
+      "head": 5,
+      "torso": 2,
+      "left_arm": 3,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "type": {
+      "head": 4,
+      "torso": 2,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "write": {
+      "head": 4,
+      "torso": 3,
+      "left_arm": 3,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "play": {
+      "head": 3,
+      "torso": 3,
+      "left_arm": 4,
+      "right_arm": 4,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "dribble": {
+      "head": 3,
+      "torso": 3,
+      "left_arm": 3,
+      "right_arm": 5,
+      "left_leg": 4,
+      "right_leg": 4
+    },
+    "juggle": {
+      "head": 4,
+      "torso": 3,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "kick": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 3,
+      "right_leg": 5
+    },
+    "stomp": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 3,
+      "right_leg": 5
+    },
+    "stamp": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 3,
+      "right_leg": 5
+    },
+    "squat": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "lunge": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "kneel": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "crouch": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "climb": {
+      "head": 3,
+      "torso": 4,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "trip": {
+      "head": 3,
+      "torso": 4,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "fall": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 4,
+      "right_arm": 4,
+      "left_leg": 4,
+      "right_leg": 4
+    },
+    "balance": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 4,
+      "right_arm": 4,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "sit": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "stand": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "rise": {
+      "head": 2,
+      "torso": 5,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "lie": {
+      "head": 2,
+      "torso": 5,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 4,
+      "right_leg": 4
+    },
+    "recline": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "lean": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "bend": {
+      "head": 2,
+      "torso": 5,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 4,
+      "right_leg": 4
+    },
+    "stoop": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 4,
+      "right_leg": 4
+    },
+    "bow": {
+      "head": 5,
+      "torso": 5,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 2,
+      "right_leg": 2
+    },
+    "duck": {
+      "head": 5,
+      "torso": 5,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "dodge": {
+      "head": 4,
+      "torso": 5,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 4,
+      "right_leg": 4
+    },
+    "look": {
+      "head": 5,
+      "torso": 2,
+      "left_arm": 1,
+      "right_arm": 1,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "nod": {
+      "head": 5,
+      "torso": 2,
+      "left_arm": 1,
+      "right_arm": 1,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "shake_head": {
+      "head": 5,
+      "torso": 2,
+      "left_arm": 1,
+      "right_arm": 1,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "gaze": {
+      "head": 5,
+      "torso": 2,
+      "left_arm": 1,
+      "right_arm": 1,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "watch": {
+      "head": 5,
+      "torso": 2,
+      "left_arm": 1,
+      "right_arm": 1,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "stare": {
+      "head": 5,
+      "torso": 2,
+      "left_arm": 1,
+      "right_arm": 1,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "glance": {
+      "head": 5,
+      "torso": 2,
+      "left_arm": 1,
+      "right_arm": 1,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "dance": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 4,
+      "right_arm": 4,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "swim": {
+      "head": 3,
+      "torso": 4,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "exercise": {
+      "head": 2,
+      "torso": 4,
+      "left_arm": 4,
+      "right_arm": 4,
+      "left_leg": 4,
+      "right_leg": 4
+    },
+    "fight": {
+      "head": 3,
+      "torso": 4,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 4,
+      "right_leg": 4
+    },
+    "box": {
+      "head": 3,
+      "torso": 4,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "wrestle": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 4,
+      "right_leg": 4
+    },
+    "salute": {
+      "head": 3,
+      "torso": 3,
+      "left_arm": 1,
+      "right_arm": 5,
+      "left_leg": 2,
+      "right_leg": 2
+    },
+    "laugh": {
+      "head": 5,
+      "torso": 4,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "cry": {
+      "head": 5,
+      "torso": 4,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "shrug": {
+      "head": 3,
+      "torso": 4,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "cheer": {
+      "head": 3,
+      "torso": 3,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 2,
+      "right_leg": 2
+    },
+    "celebrate": {
+      "head": 3,
+      "torso": 4,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "greet": {
+      "head": 4,
+      "torso": 3,
+      "left_arm": 3,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "pray": {
+      "head": 4,
+      "torso": 3,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 2,
+      "right_leg": 2
+    },
+    "sneeze": {
+      "head": 5,
+      "torso": 4,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "cough": {
+      "head": 5,
+      "torso": 4,
+      "left_arm": 2,
+      "right_arm": 3,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "yawn": {
+      "head": 5,
+      "torso": 3,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "sigh": {
+      "head": 4,
+      "torso": 4,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "wait": {
+      "head": 2,
+      "torso": 2,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 2,
+      "right_leg": 2
+    },
+    "idle": {
+      "head": 2,
+      "torso": 2,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 2,
+      "right_leg": 2
+    },
+    "rest": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 2,
+      "right_leg": 2
+    },
+    "sleep": {
+      "head": 3,
+      "torso": 4,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 2,
+      "right_leg": 2
+    },
+    "dress": {
+      "head": 3,
+      "torso": 3,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "undress": {
+      "head": 3,
+      "torso": 3,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 3,
+      "right_leg": 3
+    },
+    "phone": {
+      "head": 5,
+      "torso": 2,
+      "left_arm": 2,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "text": {
+      "head": 5,
+      "torso": 2,
+      "left_arm": 4,
+      "right_arm": 5,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "check": {
+      "head": 5,
+      "torso": 2,
+      "left_arm": 3,
+      "right_arm": 4,
+      "left_leg": 1,
+      "right_leg": 1
+    },
+    "stagger": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "slide": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "roll": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 4,
+      "right_arm": 4,
+      "left_leg": 4,
+      "right_leg": 4
+    },
+    "flip": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 4,
+      "right_arm": 4,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "cartwheel": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "handstand": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 5,
+      "right_arm": 5,
+      "left_leg": 4,
+      "right_leg": 4
+    },
+    "backflip": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 4,
+      "right_arm": 4,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "somersault": {
+      "head": 3,
+      "torso": 5,
+      "left_arm": 4,
+      "right_arm": 4,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "move": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 3,
+      "right_arm": 3,
+      "left_leg": 4,
+      "right_leg": 4
+    },
+    "stop": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 4,
+      "right_leg": 4
+    },
+    "start": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 4,
+      "right_leg": 4
+    },
+    "return": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "approach": {
+      "head": 3,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "retreat": {
+      "head": 3,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "back": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "forward": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    },
+    "side": {
+      "head": 2,
+      "torso": 3,
+      "left_arm": 2,
+      "right_arm": 2,
+      "left_leg": 5,
+      "right_leg": 5
+    }
+  },
+  "verb_count": 145,
+  "body_parts": [
+    "head",
+    "torso",
+    "left_arm",
+    "right_arm",
+    "left_leg",
+    "right_leg"
+  ],
+  "test_results": [
+    {
+      "input": "a person walks forward",
+      "num_actions": 2,
+      "actions": [
+        {
+          "verb": "walk",
+          "side": "both",
+          "importance": {
+            "head": 2,
+            "torso": 3,
+            "left_arm": 2,
+            "right_arm": 2,
+            "left_leg": 5,
+            "right_leg": 5
+          }
+        },
+        {
+          "verb": "forward",
+          "side": "both",
+          "importance": {
+            "head": 2,
+            "torso": 3,
+            "left_arm": 2,
+            "right_arm": 2,
+            "left_leg": 5,
+            "right_leg": 5
+          }
+        }
+      ],
+      "composite": {
+        "head": 2.0,
+        "torso": 3.0,
+        "left_arm": 2.0,
+        "right_arm": 2.0,
+        "left_leg": 5.0,
+        "right_leg": 5.0
+      },
+      "blend_weights": {
+        "head": [
+          0.5,
+          0.5
+        ],
+        "torso": [
+          0.5,
+          0.5
+        ],
+        "left_arm": [
+          0.5,
+          0.5
+        ],
+        "right_arm": [
+          0.5,
+          0.5
+        ],
+        "left_leg": [
+          0.5,
+          0.5
+        ],
+        "right_leg": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "input": "a person walks while looking at their phone",
+      "num_actions": 3,
+      "actions": [
+        {
+          "verb": "walk",
+          "side": "both",
+          "importance": {
+            "head": 2,
+            "torso": 3,
+            "left_arm": 2,
+            "right_arm": 2,
+            "left_leg": 5,
+            "right_leg": 5
+          }
+        },
+        {
+          "verb": "look",
+          "side": "both",
+          "importance": {
+            "head": 5,
+            "torso": 2,
+            "left_arm": 1,
+            "right_arm": 1,
+            "left_leg": 1,
+            "right_leg": 1
+          }
+        },
+        {
+          "verb": "phone",
+          "side": "both",
+          "importance": {
+            "head": 5,
+            "torso": 2,
+            "left_arm": 2,
+            "right_arm": 5,
+            "left_leg": 1,
+            "right_leg": 1
+          }
+        }
+      ],
+      "composite": {
+        "head": 5.0,
+        "torso": 3.0,
+        "left_arm": 2.0,
+        "right_arm": 5.0,
+        "left_leg": 5.0,
+        "right_leg": 5.0
+      },
+      "blend_weights": {
+        "head": [
+          0.286,
+          0.714
+        ],
+        "torso": [
+          0.6,
+          0.4
+        ],
+        "left_arm": [
+          0.667,
+          0.333
+        ],
+        "right_arm": [
+          0.667,
+          0.333
+        ],
+        "left_leg": [
+          0.833,
+          0.167
+        ],
+        "right_leg": [
+          0.833,
+          0.167
+        ]
+      }
+    },
+    {
+      "input": "a person waves their left hand while walking",
+      "num_actions": 2,
+      "actions": [
+        {
+          "verb": "wave",
+          "side": "left",
+          "importance": {
+            "head": 2,
+            "torso": 2,
+            "left_arm": 5,
+            "right_arm": 2,
+            "left_leg": 1,
+            "right_leg": 1
+          }
+        },
+        {
+          "verb": "walk",
+          "side": "left",
+          "importance": {
+            "head": 2,
+            "torso": 3,
+            "left_arm": 2,
+            "right_arm": 2,
+            "left_leg": 5,
+            "right_leg": 5
+          }
+        }
+      ],
+      "composite": {
+        "head": 2.0,
+        "torso": 3.0,
+        "left_arm": 5.0,
+        "right_arm": 2.0,
+        "left_leg": 5.0,
+        "right_leg": 5.0
+      },
+      "blend_weights": {
+        "head": [
+          0.5,
+          0.5
+        ],
+        "torso": [
+          0.4,
+          0.6
+        ],
+        "left_arm": [
+          0.714,
+          0.286
+        ],
+        "right_arm": [
+          0.5,
+          0.5
+        ],
+        "left_leg": [
+          0.167,
+          0.833
+        ],
+        "right_leg": [
+          0.167,
+          0.833
+        ]
+      }
+    },
+    {
+      "input": "a person jumps and then kicks with their right leg",
+      "num_actions": 2,
+      "actions": [
+        {
+          "verb": "jump",
+          "side": "both",
+          "importance": {
+            "head": 2,
+            "torso": 4,
+            "left_arm": 3,
+            "right_arm": 3,
+            "left_leg": 5,
+            "right_leg": 5
+          }
+        },
+        {
+          "verb": "kick",
+          "side": "right",
+          "importance": {
+            "head": 2,
+            "torso": 3,
+            "left_arm": 2,
+            "right_arm": 2,
+            "left_leg": 3,
+            "right_leg": 5
+          }
+        }
+      ],
+      "composite": {
+        "head": 2.0,
+        "torso": 4.0,
+        "left_arm": 3.0,
+        "right_arm": 3.0,
+        "left_leg": 5.0,
+        "right_leg": 5.0
+      },
+      "blend_weights": {
+        "head": [
+          0.5,
+          0.5
+        ],
+        "torso": [
+          0.571,
+          0.429
+        ],
+        "left_arm": [
+          0.6,
+          0.4
+        ],
+        "right_arm": [
+          0.6,
+          0.4
+        ],
+        "left_leg": [
+          0.625,
+          0.375
+        ],
+        "right_leg": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "input": "a person is dancing happily",
+      "num_actions": 1,
+      "actions": [
+        {
+          "verb": "dance",
+          "side": "both",
+          "importance": {
+            "head": 3,
+            "torso": 5,
+            "left_arm": 4,
+            "right_arm": 4,
+            "left_leg": 5,
+            "right_leg": 5
+          }
+        }
+      ],
+      "composite": {
+        "head": 3.0,
+        "torso": 5.0,
+        "left_arm": 4.0,
+        "right_arm": 4.0,
+        "left_leg": 5.0,
+        "right_leg": 5.0
+      },
+      "blend_weights": null
+    },
+    {
+      "input": "a person sits and stretches their arms",
+      "num_actions": 2,
+      "actions": [
+        {
+          "verb": "sit",
+          "side": "both",
+          "importance": {
+            "head": 2,
+            "torso": 4,
+            "left_arm": 2,
+            "right_arm": 2,
+            "left_leg": 5,
+            "right_leg": 5
+          }
+        },
+        {
+          "verb": "stretch",
+          "side": "both",
+          "importance": {
+            "head": 2,
+            "torso": 4,
+            "left_arm": 5,
+            "right_arm": 5,
+            "left_leg": 4,
+            "right_leg": 4
+          }
+        }
+      ],
+      "composite": {
+        "head": 2.0,
+        "torso": 4.0,
+        "left_arm": 5.0,
+        "right_arm": 5.0,
+        "left_leg": 5.0,
+        "right_leg": 5.0
+      },
+      "blend_weights": {
+        "head": [
+          0.5,
+          0.5
+        ],
+        "torso": [
+          0.5,
+          0.5
+        ],
+        "left_arm": [
+          0.286,
+          0.714
+        ],
+        "right_arm": [
+          0.286,
+          0.714
+        ],
+        "left_leg": [
+          0.556,
+          0.444
+        ],
+        "right_leg": [
+          0.556,
+          0.444
+        ]
+      }
+    },
+    {
+      "input": "a person is having a hearty laugh and makes a jovial motion with their left hand",
+      "num_actions": 1,
+      "actions": [
+        {
+          "verb": "laugh",
+          "side": "both",
+          "importance": {
+            "head": 5,
+            "torso": 4,
+            "left_arm": 3,
+            "right_arm": 3,
+            "left_leg": 1,
+            "right_leg": 1
+          }
+        }
+      ],
+      "composite": {
+        "head": 5.0,
+        "torso": 4.0,
+        "left_arm": 3.0,
+        "right_arm": 3.0,
+        "left_leg": 1.0,
+        "right_leg": 1.0
+      },
+      "blend_weights": null
+    },
+    {
+      "input": "a man steps back, picks something up and puts it to his head",
+      "num_actions": 3,
+      "actions": [
+        {
+          "verb": "back",
+          "side": "both",
+          "importance": {
+            "head": 2,
+            "torso": 3,
+            "left_arm": 2,
+            "right_arm": 2,
+            "left_leg": 5,
+            "right_leg": 5
+          }
+        },
+        {
+          "verb": "pick",
+          "side": "both",
+          "importance": {
+            "head": 3,
+            "torso": 4,
+            "left_arm": 4,
+            "right_arm": 5,
+            "left_leg": 3,
+            "right_leg": 3
+          }
+        },
+        {
+          "verb": "put",
+          "side": "both",
+          "importance": {
+            "head": 3,
+            "torso": 3,
+            "left_arm": 4,
+            "right_arm": 5,
+            "left_leg": 2,
+            "right_leg": 2
+          }
+        }
+      ],
+      "composite": {
+        "head": 3.0,
+        "torso": 4.0,
+        "left_arm": 4.0,
+        "right_arm": 5.0,
+        "left_leg": 5.0,
+        "right_leg": 5.0
+      },
+      "blend_weights": {
+        "head": [
+          0.4,
+          0.6
+        ],
+        "torso": [
+          0.429,
+          0.571
+        ],
+        "left_arm": [
+          0.333,
+          0.667
+        ],
+        "right_arm": [
+          0.286,
+          0.714
+        ],
+        "left_leg": [
+          0.625,
+          0.375
+        ],
+        "right_leg": [
+          0.625,
+          0.375
+        ]
+      }
+    },
+    {
+      "input": "someone walks forward while talking on the phone",
+      "num_actions": 3,
+      "actions": [
+        {
+          "verb": "walk",
+          "side": "both",
+          "importance": {
+            "head": 2,
+            "torso": 3,
+            "left_arm": 2,
+            "right_arm": 2,
+            "left_leg": 5,
+            "right_leg": 5
+          }
+        },
+        {
+          "verb": "forward",
+          "side": "both",
+          "importance": {
+            "head": 2,
+            "torso": 3,
+            "left_arm": 2,
+            "right_arm": 2,
+            "left_leg": 5,
+            "right_leg": 5
+          }
+        },
+        {
+          "verb": "phone",
+          "side": "both",
+          "importance": {
+            "head": 5,
+            "torso": 2,
+            "left_arm": 2,
+            "right_arm": 5,
+            "left_leg": 1,
+            "right_leg": 1
+          }
+        }
+      ],
+      "composite": {
+        "head": 5.0,
+        "torso": 3.0,
+        "left_arm": 2.0,
+        "right_arm": 5.0,
+        "left_leg": 5.0,
+        "right_leg": 5.0
+      },
+      "blend_weights": {
+        "head": [
+          0.5,
+          0.5
+        ],
+        "torso": [
+          0.5,
+          0.5
+        ],
+        "left_arm": [
+          0.5,
+          0.5
+        ],
+        "right_arm": [
+          0.5,
+          0.5
+        ],
+        "left_leg": [
+          0.5,
+          0.5
+        ],
+        "right_leg": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "input": "a person throws a ball with their right hand while standing on their left leg",
+      "num_actions": 2,
+      "actions": [
+        {
+          "verb": "throw",
+          "side": "both",
+          "importance": {
+            "head": 3,
+            "torso": 4,
+            "left_arm": 3,
+            "right_arm": 5,
+            "left_leg": 3,
+            "right_leg": 3
+          }
+        },
+        {
+          "verb": "stand",
+          "side": "both",
+          "importance": {
+            "head": 2,
+            "torso": 4,
+            "left_arm": 2,
+            "right_arm": 2,
+            "left_leg": 5,
+            "right_leg": 5
+          }
+        }
+      ],
+      "composite": {
+        "head": 3.0,
+        "torso": 4.0,
+        "left_arm": 3.0,
+        "right_arm": 5.0,
+        "left_leg": 5.0,
+        "right_leg": 5.0
+      },
+      "blend_weights": {
+        "head": [
+          0.6,
+          0.4
+        ],
+        "torso": [
+          0.5,
+          0.5
+        ],
+        "left_arm": [
+          0.6,
+          0.4
+        ],
+        "right_arm": [
+          0.714,
+          0.286
+        ],
+        "left_leg": [
+          0.375,
+          0.625
+        ],
+        "right_leg": [
+          0.375,
+          0.625
+        ]
+      }
+    }
+  ]
+}
